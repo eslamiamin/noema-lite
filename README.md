@@ -1,0 +1,2 @@
+# NOEMA Lite v0.1
+Offline notebook: Today, Plan (Saturday–Friday), Reflect. No accounts or external dependencies. Deploy all six files to GitHub Pages root of a separate public repository. Install from Chrome on Android after first online load. Storage key: noema-lite-v1; separate from NOEMA. Export JSON backups regularly. Restore accepts Lite schema 1 only. No automatic migration from NOEMA. Test installation, airplane mode, reboot, Persian input, task editing, week rollover, backup/restore before relying on it.
